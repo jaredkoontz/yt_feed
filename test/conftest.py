@@ -1,3 +1,4 @@
+import builtins
 import os
 
 import pytest
@@ -25,7 +26,7 @@ def mock_yt_api(monkeypatch: pytest.MonkeyPatch):
             return _FakeListReq(channel_data.channel)
 
     class _FakeCollection:
-        def __init__(self, items: list[dict]):
+        def __init__(self, items: builtins.list[dict]):
             self._items = items
 
         def list(self, **kwargs):

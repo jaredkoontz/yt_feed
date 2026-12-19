@@ -1,3 +1,5 @@
+import builtins
+
 import pytest
 
 from test.data.video_data import video_data
@@ -30,7 +32,7 @@ class _PagingCollection:
     the page token it was asked for each time.
     """
 
-    def __init__(self, pages: list[dict]):
+    def __init__(self, pages: builtins.list[dict]):
         self._pages = list(pages)
         self.page_tokens: list[str] = []
 
