@@ -35,5 +35,7 @@ repos:
     hooks:
       - id: pyrefly-check
         name: Pyrefly (type checking)
+        # run the uv.lock-pinned pyrefly from the project venv so local and CI match
+        entry: uv run --frozen pyrefly check
         pass_filenames: false
         language: system

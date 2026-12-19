@@ -49,9 +49,6 @@ jobs:
             echo "PR version $pr_version is already ahead of main ($main_version)"
           fi
 
-      - name: Install pyrefly
-        run: uv tool install pyrefly
-
       - name: "Set up Python"
         uses: actions/setup-python@v6
         with:
